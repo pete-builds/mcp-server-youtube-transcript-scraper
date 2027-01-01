@@ -1,4 +1,4 @@
-fastmcp==3.4.10
+fastmcp==4.2.12
 youtube-transcript-api==1.2.6
 uvicorn==0.46.0
 python-dotenv==1.2.2
